@@ -1,0 +1,28 @@
+{
+  "audit": "CurveYield cyvlSDT Deployment Package v64",
+  "collector": {
+    "repository": "curveyield3/Contract-Automation",
+    "workflow": ".github/workflows/security-intelligence-phase0-v1.yml",
+    "commit": "a1519f9ffdb519b2552285bf3fc335b02b3f0822",
+    "runId": 45175991294,
+    "attempt": 1,
+    "status": "completed",
+    "conclusion": "success",
+    "startedAt": "2026-11-23T12:37:00Z",
+    "updatedAt": "2026-11-23T12:44:51Z",
+    "artifactId": 14818469116,
+    "artifactSha256": "f1c897782e4fcf62f90f047675ef002fb4bac8228728218f5f3ed85049e69c11"
+  },
+  "evidence": {
+    "manifest": "PREFLIGHT_MANIFEST_v1.json",
+    "manifestSha256": "6b2e746f0b18f0e481ab52acb21f0c094947a1d3db773d1b6ab318527a61ce80",
+    "manifestFilesVerified": 12,
+    "rawObservations": {
+      "slither": 554,
+      "wake": 96,
+      "mythril": 149,
+      "total": 799
+    },
+    "note": "Public provenance and aggregate evidence only. Raw files are individually attached to the owner's PDF; manifest hashes identify their exact bytes. This record does not represent runtime testing."
+  }
+}

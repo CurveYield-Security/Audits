@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "curveyield-security-clean-preflight-v1",
+  "status": "COLLECTED",
+  "notSecurityVerdict": true,
+  "sourceAdmissionVerified": true,
+  "sourceOnly": false,
+  "source": {
+    "repository": "curveyield3/Smart-Contracts",
+    "commit": "6b058498554f58936daf1216c222d554ee666f5e",
+    "archivePath": "Audit-Intake/CurveYield-cyvlSDT-Deployment-Package-v64.zip",
+    "expectedSha256": "a2d46ab6bf63a760efecf914f36419b8ec271c0e36f9b3ee9821cd842ea0d7ee",
+    "observedSha256": "a2d46ab6bf63a760efecf914f36419b8ec271c0e36f9b3ee9821cd842ea0d7ee"
+  },
+  "buildStatus": "completed",
+  "slitherStatus": "COMPLETED",
+  "wakeStatus": "COMPLETED",
+  "wakeSolidityUnitCount": 3,
+  "wakeFindingCount": 96,
+  "mythrilStatus": "COMPLETED",
+  "mythrilEligibleCount": 13,
+  "mythrilCompletedCount": 13,
+  "mythrilFindingCount": 149,
+  "warnings": [],
+  "files": [
+    {
+      "name": "BUILD_AND_SOURCE_IDENTITY_v1.json",
+      "bytes": 16034,
+      "sha256": "7e5581f44feb7fb5fb043d3eacd49b6e49071f719aba4c1b0a7001d72c8aacf5"
+    },
+    {
+      "name": "MYTHRIL_v1.json",
+      "bytes": 3674055,
+      "sha256": "5b1f89157e130c8320abc84b749a19f81b5ec6b107ceaca6c408140419dacbf1"
+    },
+    {
+      "name": "PHASE0_DEPLOY_CONFIG_EXECUTION_v1.json",
+      "bytes": 4357,
+      "sha256": "5052238c313c48c51e6226087b0e177eed76808f121e8407c3e56e4e69eb2427"
+    },
+    {
+      "name": "PHASE0_EXECUTION_BUILD_ARTIFACTS_v2.json",
+      "bytes": 2229205,
+      "sha256": "3db031a821577878f890caabd663a9913a1c213b505b5c0a9c8fcb843ea9baf2"
+    },
+    {
+      "name": "PROJECT_READINESS_AUTOMATED_v1.json",
+      "bytes": 234893,
+      "sha256": "9228559e2cd1a7186d61c9ccc45a39b73b06597912b41d1861a6d5c4dc0292ac"
+    },
+    {
+      "name": "REVIEW_INVENTORY_v1.json",
+      "bytes": 1538501,
+      "sha256": "edee74031ffcfffbec5ee7aa3db00c29dbd6476d7cd3e2a3533583a8b16c89ca"
+    },
+    {
+      "name": "SBOM_v1.json",
+      "bytes": 38580,
+      "sha256": "a75d9e05fb00c8411d5608ae0b2f5a22d0678fa016d5b7c42b3f9f6c3b358539"
+    },
+    {
+      "name": "SLITHER_v1.json",
+      "bytes": 48936779,
+      "sha256": "51c87b07f4a94b5ad01f4df4dd38ef1ca0a9864bfee8b58769945514c2f7d21e"
+    },
+    {
+      "name": "SOURCE_INTELLIGENCE_AUTOMATED_v1.json",
+      "bytes": 4220955,
+      "sha256": "a0df57e6511af614e40eee40d651c5a40eb28eff3baeabad3f258605af2b24d6"
+    },
+    {
+      "name": "SYSTEM_FACTS_v1.json",
+      "bytes": 136350,
+      "sha256": "8cd03e0ea3cd2bb786badc1272d2843accde7b1260f8bfc9e4ecd26fe8093f6d"
+    },
+    {
+      "name": "TOOLCHAIN_REQUIREMENTS_v1.json",
+      "bytes": 3921,
+      "sha256": "fe2850e4d1153ca91c1fc9f788e077be0d43a000b9c3b45a7461b79865e8ad14"
+    },
+    {
+      "name": "WAKE_v1.json",
+      "bytes": 278326,
+      "sha256": "11ab896ae4d542c18cd15235e9fb881f5a1cb35e274408d04a042f00ca0de5e0"
+    }
+  ]
+}
