@@ -1,0 +1,274 @@
+{
+  "revision": "v2-proposed-content-redesign",
+  "status": "DESIGN_CANDIDATE_NEW_GEOMETRY_NOT_FROZEN",
+  "reference_original_sha256": "849a0a4a0aa65bf7e91096f43ac3abadc73f4b9fd263bcc07929fcd0e8ede71a",
+  "original_page_size_pt": [
+    595.28,
+    841.89
+  ],
+  "coordinate_system": "PyMuPDF top-left points; exact candidate new geometry, valid only for this specimen. Actual output page derived after pagination; final map requires reviewed adoption.",
+  "specimen_file": "CurveYield_Security_Intelligence_v16_PDF_Link_Placement_Specimen_v2.pdf",
+  "specimen_sha256": "e95d24b8262141b21f8ca113a5f91349e50b8164527a0e4131991be419d9cf12",
+  "specimen_only_demo_appendix_page": 15,
+  "slots": [
+    {
+      "id": "PUB-01",
+      "target_role": "public_archive_index",
+      "visible_label": "Audit archive",
+      "output_page": 2,
+      "rect_pt": [
+        396,
+        143,
+        547,
+        166
+      ],
+      "section": "Executive summary",
+      "role_status": "DESIGN_ONLY_NO_EXTERNAL_TARGET",
+      "actual_immutable_url": null,
+      "actual_target_sha256": null
+    },
+    {
+      "id": "PUB-02",
+      "target_role": "detection_investigation_workbook",
+      "visible_label": "Fully Investigated Source Detections",
+      "output_page": 2,
+      "rect_pt": [
+        310,
+        302,
+        543,
+        399
+      ],
+      "section": "Executive summary",
+      "role_status": "DESIGN_ONLY_NO_EXTERNAL_TARGET",
+      "actual_immutable_url": null,
+      "actual_target_sha256": null
+    },
+    {
+      "id": "PUB-03",
+      "target_role": "living_security_intelligence_record",
+      "visible_label": "Security Intelligence Record",
+      "output_page": 9,
+      "rect_pt": [
+        359,
+        327,
+        547,
+        350
+      ],
+      "section": "Investigation and stage outcomes",
+      "role_status": "DESIGN_ONLY_NO_EXTERNAL_TARGET",
+      "actual_immutable_url": null,
+      "actual_target_sha256": null
+    },
+    {
+      "id": "PUB-04",
+      "target_role": "independent_assurance_review",
+      "visible_label": "Independent assurance review",
+      "output_page": 12,
+      "rect_pt": [
+        349,
+        141,
+        547,
+        167
+      ],
+      "section": "Independent assurance",
+      "role_status": "DESIGN_ONLY_NO_EXTERNAL_TARGET",
+      "actual_immutable_url": null,
+      "actual_target_sha256": null
+    },
+    {
+      "id": "PUB-05",
+      "target_role": "evidence_package_zip",
+      "visible_label": "Supporting evidence package",
+      "output_page": 14,
+      "rect_pt": [
+        162,
+        202,
+        373,
+        228
+      ],
+      "section": "Evidence index and conclusion",
+      "role_status": "DESIGN_ONLY_NO_EXTERNAL_TARGET",
+      "actual_immutable_url": null,
+      "actual_target_sha256": null
+    },
+    {
+      "id": "PUB-06",
+      "target_role": "durable_operator_report",
+      "visible_label": "Audit execution report",
+      "output_page": 14,
+      "rect_pt": [
+        162,
+        239,
+        373,
+        265
+      ],
+      "section": "Evidence index and conclusion",
+      "role_status": "DESIGN_ONLY_NO_EXTERNAL_TARGET",
+      "actual_immutable_url": null,
+      "actual_target_sha256": null
+    },
+    {
+      "id": "PUB-07",
+      "target_role": "evidence_payload_manifest",
+      "visible_label": "Evidence manifest",
+      "output_page": 14,
+      "rect_pt": [
+        162,
+        276,
+        373,
+        302
+      ],
+      "section": "Evidence index and conclusion",
+      "role_status": "DESIGN_ONLY_NO_EXTERNAL_TARGET",
+      "actual_immutable_url": null,
+      "actual_target_sha256": null
+    },
+    {
+      "id": "PUB-08",
+      "target_role": "final_pdf",
+      "visible_label": "Final security audit PDF",
+      "output_page": null,
+      "rect_pt": null,
+      "section": "Detached external archive index",
+      "actual_immutable_url": null,
+      "actual_target_sha256": null,
+      "role_status": "EXTERNAL_ONLY_NOT_POPULATED"
+    }
+  ],
+  "fictional_dataset": {
+    "files": {
+      "admitted": 40,
+      "reviewed": 36,
+      "unreviewed": 4
+    },
+    "source": {
+      "inventory": 116,
+      "local": 104,
+      "external_boundary": 8,
+      "justified_excluded": 2,
+      "untraced": 2,
+      "applicable": 114,
+      "traced": 112
+    },
+    "branch": {
+      "inventory": 74,
+      "local": 61,
+      "external_boundary": 6,
+      "justified_excluded": 2,
+      "untraced": 5,
+      "applicable": 72,
+      "traced": 67
+    },
+    "functions": {
+      "total": 32,
+      "supported": 29,
+      "pending": 3
+    },
+    "property": {
+      "total": 27,
+      "established": 23,
+      "conditional": 2,
+      "deficient": 1,
+      "unresolved": 1
+    },
+    "conditions": {
+      "total": 64,
+      "established": 58,
+      "partial": 4,
+      "unreviewed": 2
+    },
+    "evidence": {
+      "total": 43,
+      "supported": 38,
+      "disputed": 2,
+      "pending": 3
+    },
+    "native": {
+      "total": 84,
+      "fully_investigated": 72,
+      "open": 12,
+      "canonical": 51,
+      "adjudicated": 44,
+      "pending_groups": 7
+    },
+    "findings": {
+      "critical": 0,
+      "high": 0,
+      "medium": 1,
+      "low": 0,
+      "minor": 3,
+      "gas": 2,
+      "other_closed_groups": 38
+    },
+    "exam": {
+      "total": 147,
+      "pass": 140,
+      "fail": 3,
+      "unverified": 4,
+      "na": 0,
+      "waiver": 0
+    }
+  },
+  "section_sequence": [
+    [
+      1,
+      "Security audit report"
+    ],
+    [
+      2,
+      "Executive summary"
+    ],
+    [
+      3,
+      "Scope and source identity"
+    ],
+    [
+      4,
+      "Protocol relationships"
+    ],
+    [
+      5,
+      "Protected rights and authority"
+    ],
+    [
+      6,
+      "Economic and accounting assurance"
+    ],
+    [
+      7,
+      "Lifecycle and condition coverage"
+    ],
+    [
+      8,
+      "Five-dimensional coverage"
+    ],
+    [
+      9,
+      "Investigation and stage outcomes"
+    ],
+    [
+      10,
+      "Supported security finding"
+    ],
+    [
+      11,
+      "Remediation and preservation"
+    ],
+    [
+      12,
+      "Independent assurance"
+    ],
+    [
+      13,
+      "Other recommendations"
+    ],
+    [
+      14,
+      "Evidence index and conclusion"
+    ],
+    [
+      15,
+      "Specimen hyperlink key"
+    ]
+  ]
+}
