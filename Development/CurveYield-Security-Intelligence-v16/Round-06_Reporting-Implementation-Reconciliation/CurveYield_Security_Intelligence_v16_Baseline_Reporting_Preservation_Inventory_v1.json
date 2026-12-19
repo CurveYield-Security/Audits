@@ -1,0 +1,195 @@
+{
+  "revision": "v1",
+  "scope": "REPORTING_DOCUMENTATION_AND_ARTIFACT_GOVERNANCE_ONLY",
+  "status": "BASELINE_OBSERVED_READ_ONLY_NO_PLUGIN_EDIT",
+  "observed_plugin_name": "curveyield-security-intelligence",
+  "observed_version": "15.0.17",
+  "observed_editable_scope": "USER/private; actual Plugin Creator source read succeeded; private backend identifiers deliberately omitted from this public document",
+  "source_verification": "15 path/size matches against current attached release inventory; 10 relevant UTF-8 source files independently byte-hash matched to current source reader. Remaining 5 are local byte fingerprints and remote path/size matches, not an independently retrieved remote byte digest. Approved reference PDF local digest separately equals governing pinned digest.",
+  "design_repo_commit": "c6ed874068ff5151e365f9f48dbd4032e01dc700",
+  "baseline_files": [
+    {
+      "relative_path": ".claude-plugin/plugin.json",
+      "size_bytes": 294,
+      "local_sha256": "c19d4cfe9cf681c2cb690345d2a9b04e32cc15febc9a314c63742ece7944335a",
+      "remote_inventory_size_match": true,
+      "remote_text_sha256_match": true,
+      "preservation_disposition": "PRESERVE_NOW",
+      "scope_note": "Compatibility metadata. Synchronize real release metadata only at actual approved release."
+    },
+    {
+      "relative_path": ".codex-plugin/plugin.json",
+      "size_bytes": 6735,
+      "local_sha256": "85f80f7b275dc37fca74ea74dd04029521197772c3c98513a68fcf1dd62d1a0d",
+      "remote_inventory_size_match": true,
+      "remote_text_sha256_match": true,
+      "preservation_disposition": "PRESERVE_NOW",
+      "scope_note": "Compatibility and host metadata. Preserve all existing host configuration; no new tool or extension."
+    },
+    {
+      "relative_path": "CHANGELOG_v15.md",
+      "size_bytes": 27639,
+      "local_sha256": "c8f91362c1f988d665e573cd11c27dad65f274c6dcbbf3707ff785a19adba961",
+      "remote_inventory_size_match": true,
+      "remote_text_sha256_match": true,
+      "preservation_disposition": "PRESERVE_HISTORY",
+      "scope_note": "Historical release record, not current authority; add actual release note only after an approved change."
+    },
+    {
+      "relative_path": "README_v15.md",
+      "size_bytes": 32378,
+      "local_sha256": "d746596ee4052e90bbc5c3cb906270a1f5f48284e1d1f9217e100c37d7b07676",
+      "remote_inventory_size_match": true,
+      "remote_text_sha256_match": true,
+      "preservation_disposition": "PRESERVE_HISTORY",
+      "scope_note": "Existing supersession notice at lines 13–15 is correct. Do not edit historical entries; an actual release may add an accurate current release note."
+    },
+    {
+      "relative_path": "plugin.json",
+      "size_bytes": 6889,
+      "local_sha256": "7b193a242a8b275b2b438cb094e48d27999b954f0724a964a8ed7386216f319d",
+      "remote_inventory_size_match": true,
+      "remote_text_sha256_match": true,
+      "preservation_disposition": "PRESERVE_NOW",
+      "scope_note": "Effective manifest; version and truthful documentation discoverability may be updated only for an actual later approved release; do not change integrations, identity, permissions or prompts."
+    },
+    {
+      "relative_path": "skills/curveyield-deep-audit/SKILL.md",
+      "size_bytes": 9730,
+      "local_sha256": "fdee5a15cf49402f472c9edd425c9891e91d12c1217983e23ca04ffa9493565f",
+      "remote_inventory_size_match": true,
+      "remote_text_sha256_match": null,
+      "preservation_disposition": "PRESERVE_UNCHANGED_OUT_OF_SCOPE",
+      "scope_note": "Separate deep-campaign activation boundary; no change or technical operational mapping."
+    },
+    {
+      "relative_path": "skills/curveyield-manual-audit-pdf/SKILL.md",
+      "size_bytes": 19660,
+      "local_sha256": "86e8cfd10d2e0ed1516023a678f560a1af108a83acfbb57ec3c418b42b6252cd",
+      "remote_inventory_size_match": true,
+      "remote_text_sha256_match": true,
+      "preservation_disposition": "REPORTING_CLAUSES_ONLY",
+      "scope_note": "Current manual PDF authority; consolidate retired-family override and report delivery/identity references; no automatic publisher."
+    },
+    {
+      "relative_path": "skills/curveyield-manual-audit-pdf/references/field-geometry_v1.json",
+      "size_bytes": 168482,
+      "local_sha256": "2aebc368b0c156d50ce6b299db7b8d668d34b017d30f118359fa78d6313f3759",
+      "remote_inventory_size_match": true,
+      "remote_text_sha256_match": true,
+      "preservation_disposition": "PRESERVE_UNCHANGED",
+      "scope_note": "Approved original text/geometry inventory; v3 candidate map is lineage, not a replacement."
+    },
+    {
+      "relative_path": "skills/curveyield-manual-audit-pdf/references/page-map_v5.md",
+      "size_bytes": 34694,
+      "local_sha256": "04f5f269add3bf1527f9c603809b560ad1be1f5085f81e9ae821670e635de86f",
+      "remote_inventory_size_match": true,
+      "remote_text_sha256_match": true,
+      "preservation_disposition": "SCOPE_REPORTING_CANDIDATE",
+      "scope_note": "Existing approved family field contract; amend stale retired-family references only in candidate v6, preserve all applicable fields. New physical layout remains separate pending adoption."
+    },
+    {
+      "relative_path": "skills/curveyield-manual-audit-pdf/references/reference_v1.pdf",
+      "size_bytes": 209606,
+      "local_sha256": "849a0a4a0aa65bf7e91096f43ac3abadc73f4b9fd263bcc07929fcd0e8ede71a",
+      "remote_inventory_size_match": true,
+      "remote_text_sha256_match": null,
+      "preservation_disposition": "PRESERVE_UNCHANGED",
+      "scope_note": "Exact historical approved reference. Local bytes verified against existing pinned SHA; private source not republished."
+    },
+    {
+      "relative_path": "skills/curveyield-security-intelligence/SKILL.md",
+      "size_bytes": 175157,
+      "local_sha256": "fe7aaa47c71f4b3b358fa74c77d5cf12306cdefe5d42d3de159cb83b35372622",
+      "remote_inventory_size_match": true,
+      "remote_text_sha256_match": true,
+      "preservation_disposition": "REPORTING_CLAUSES_ONLY",
+      "scope_note": "Current standalone skill. Limit candidate edits to the reporting/end-delivery clauses identified in change register; leave operational and analytical body unchanged."
+    },
+    {
+      "relative_path": "skills/curveyield-security-intelligence/assets/SECURITY_ANALYSIS_RECORD_TEMPLATE_v9.md",
+      "size_bytes": 36931,
+      "local_sha256": "97119c34debb56b840691de3943ca7a85d143b465a22a9eb2fd7ba6d80a1eac6",
+      "remote_inventory_size_match": true,
+      "remote_text_sha256_match": true,
+      "preservation_disposition": "PRESERVE_NOW",
+      "scope_note": "Existing record and embedded copy are byte-identical. Candidate reporting extensions refer to existing record fields; later approved template changes require synchronized exact copy."
+    },
+    {
+      "relative_path": "skills/curveyield-security-intelligence/references/phase0-evidence-compatibility-v15.md",
+      "size_bytes": 12791,
+      "local_sha256": "c2043714d0a3f6ed821f2818153bfa509076d70dbf741fb07c8319ca704e07a1",
+      "remote_inventory_size_match": true,
+      "remote_text_sha256_match": null,
+      "preservation_disposition": "PRESERVE_UNCHANGED_OUT_OF_SCOPE",
+      "scope_note": "Technical collection compatibility; inventory identity only."
+    },
+    {
+      "relative_path": "skills/curveyield-security-intelligence/references/source-provenance.md",
+      "size_bytes": 1614,
+      "local_sha256": "bedb97c7d8828a062acc921df2dc2b9e4a627d2e3c4514e061df7f1d646578aa",
+      "remote_inventory_size_match": true,
+      "remote_text_sha256_match": null,
+      "preservation_disposition": "PRESERVE_UNCHANGED_OUT_OF_SCOPE",
+      "scope_note": "Source provenance reference; inventory identity only."
+    },
+    {
+      "relative_path": "skills/curveyield-source-packaging/SKILL.md",
+      "size_bytes": 31372,
+      "local_sha256": "21d2f06f3d0eb5b047df7038c746e18ae9e838b058bb17adab13809f8a03f951",
+      "remote_inventory_size_match": true,
+      "remote_text_sha256_match": null,
+      "preservation_disposition": "PRESERVE_UNCHANGED_OUT_OF_SCOPE",
+      "scope_note": "Separate packaging component; no change."
+    }
+  ],
+  "design_inputs": [
+    {
+      "file": "CurveYield_Security_Intelligence_v16_Development_Blueprint_v3.md",
+      "sha256": "2c969c4ca52a8645aa8ce27983a7d4a7f7f97d1f3bbf9762242d7572162be2ca"
+    },
+    {
+      "file": "CurveYield_Security_Intelligence_v16_Standardized_Template_Catalog_v2.md",
+      "sha256": "fa3a1ea6426102ca4743ab4643694572550aad51f58af4e2f311dfeab8b7b568"
+    },
+    {
+      "file": "CurveYield_Security_Intelligence_v16_Template_Forms_v2.zip",
+      "sha256": "fe0a45e7381c71096b44974e184f7d4ce1adf3bbac712050a1f5fb24e25a9627"
+    },
+    {
+      "file": "CurveYield_Security_Intelligence_v16_Quality_Inspection_Catalog_v2.md",
+      "sha256": "b301850004af8de6cfb09baf327f5aeef9c06c964cc04bc2e323db7a18cac282"
+    },
+    {
+      "file": "CurveYield_Security_Intelligence_v16_Quality_Inspection_Catalog_v2.json",
+      "sha256": "d108192fb82ff09173e13c6d393052b23c06d019fc49ea7eaeeb2560db682bb2"
+    },
+    {
+      "file": "CurveYield_Security_Intelligence_v16_Four_Role_Responsibility_Contract_v2.md",
+      "sha256": "5849d5651cc5cdad6815a3783254b1201a401260120dc0ad96bf5bc78c475489"
+    },
+    {
+      "file": "CurveYield_Security_Intelligence_v16_PDF_Template_Design_v3.md",
+      "sha256": "a1320991086626143dc62764a842bf7471b60e329a802c6ae9ebe217c1225ee9"
+    },
+    {
+      "file": "CurveYield_Security_Intelligence_v16_PDF_Link_Matrix_v3.json",
+      "sha256": "d3dbe98118b7644140e79687837e84c570fdf4952ff235290628172c5926740d"
+    },
+    {
+      "file": "CurveYield_Security_Intelligence_v16_PDF_Link_Placement_Specimen_v2.pdf",
+      "sha256": "e95d24b8262141b21f8ca113a5f91349e50b8164527a0e4131991be419d9cf12"
+    },
+    {
+      "file": "CurveYield_Security_Intelligence_v16_Round_05_Consolidation_Verification_Receipt_v1.md",
+      "sha256": "83ca9e2ae9eadef5e1ae2beacde754529702773a548dc0a4cf0badcdd1ca7f71"
+    }
+  ],
+  "embedded_record_template": {
+    "asset_sha256": "97119c34debb56b840691de3943ca7a85d143b465a22a9eb2fd7ba6d80a1eac6",
+    "exact_asset_byte_sequence_present_once": true,
+    "status": "PRESERVE_AUTHORITATIVE_PAIR"
+  },
+  "approved_pdf_reference_sha256": "849a0a4a0aa65bf7e91096f43ac3abadc73f4b9fd263bcc07929fcd0e8ede71a"
+}
