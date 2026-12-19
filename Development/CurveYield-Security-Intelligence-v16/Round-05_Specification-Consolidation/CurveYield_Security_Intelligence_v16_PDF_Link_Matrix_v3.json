@@ -1,0 +1,308 @@
+{
+  "revision": "v3",
+  "status": "CONSOLIDATED_DESIGN_MAP_NOT_PRODUCTION_ADOPTED",
+  "authority": "Blueprint v3 sections 9.2, 9.7, 9.9; current approved manual PDF companion remains governing until actual adopted field geometry is pinned. Original-aligned v1 and redesigned v2 coordinates are both design references, not live measurements.",
+  "baseline_reference_sha256": "849a0a4a0aa65bf7e91096f43ac3abadc73f4b9fd263bcc07929fcd0e8ede71a",
+  "baseline_reference_pages": 25,
+  "page_size_pt": [
+    595.28,
+    841.89
+  ],
+  "coordinate_system": "PDF points; PyMuPDF top-left; fixed primary rectangle on the first specified family instance; calculate actual output page after pagination",
+  "legacy_map": {
+    "file": "CurveYield_Security_Intelligence_v16_PDF_Link_Matrix_v1.json",
+    "sha256": "370c2c4ad45830d827d69e64720dbdfbdfca2ead716cf776165d6d54c7f8b2b2"
+  },
+  "candidate_map": {
+    "file": "CurveYield_Security_Intelligence_v16_PDF_Link_Matrix_v2.json",
+    "sha256": "c01dce8fff4d806732855ff08def1357a7667357d31d9330d3ad9646762c9e8d"
+  },
+  "candidate_specimen": {
+    "file": "CurveYield_Security_Intelligence_v16_PDF_Link_Placement_Specimen_v2.pdf",
+    "sha256": "e95d24b8262141b21f8ca113a5f91349e50b8164527a0e4131991be419d9cf12",
+    "demonstration_key_page": 15
+  },
+  "adopted_field_map_ref": null,
+  "public_repository": "CurveYield-Security/Audits",
+  "slots": [
+    {
+      "id": "PUB-01",
+      "target_role": "public_archive_index",
+      "visible_label": "Audit archive",
+      "primary_occurrences_in_pdf": 1,
+      "logical_instance": "first applicable section instance",
+      "target_contract": "payload commit-pinned exact index",
+      "original_reference_family": 3,
+      "original_geometry_ids": [
+        "P03-L008"
+      ],
+      "original_aligned_v1_proposed_rect_pt": [
+        398,
+        437,
+        535,
+        455
+      ],
+      "legacy_semantic_section": "Executive summary",
+      "candidate_semantic_section": "Executive summary",
+      "candidate_specimen_page": 2,
+      "candidate_rect_pt": [
+        396,
+        143,
+        547,
+        166
+      ],
+      "adopted_family_or_field": null,
+      "adopted_rect_pt": null,
+      "actual_output_page": null,
+      "actual_annotation_rect_pt": null,
+      "actual_immutable_url": null,
+      "actual_target_sha256": null,
+      "actual_release_commit": null,
+      "actual_verification_status": "UNPOPULATED_DESIGN_ONLY"
+    },
+    {
+      "id": "PUB-02",
+      "target_role": "detection_investigation_workbook",
+      "visible_label": "Fully Investigated Source Detections",
+      "primary_occurrences_in_pdf": 1,
+      "logical_instance": "first applicable section instance",
+      "target_contract": "payload commit-pinned exact workbook",
+      "original_reference_family": 3,
+      "original_geometry_ids": [
+        "P03-L041",
+        "P03-L042"
+      ],
+      "original_aligned_v1_proposed_rect_pt": [
+        180,
+        600,
+        286,
+        651
+      ],
+      "legacy_semantic_section": "Executive summary",
+      "candidate_semantic_section": "Executive summary",
+      "candidate_specimen_page": 2,
+      "candidate_rect_pt": [
+        310,
+        302,
+        543,
+        399
+      ],
+      "adopted_family_or_field": null,
+      "adopted_rect_pt": null,
+      "actual_output_page": null,
+      "actual_annotation_rect_pt": null,
+      "actual_immutable_url": null,
+      "actual_target_sha256": null,
+      "actual_release_commit": null,
+      "actual_verification_status": "UNPOPULATED_DESIGN_ONLY"
+    },
+    {
+      "id": "PUB-03",
+      "target_role": "living_security_intelligence_record",
+      "visible_label": "Security Intelligence Record",
+      "primary_occurrences_in_pdf": 1,
+      "logical_instance": "first applicable section instance",
+      "target_contract": "payload commit-pinned exact living record",
+      "original_reference_family": 7,
+      "original_geometry_ids": [
+        "P07-L034",
+        "P07-L035"
+      ],
+      "original_aligned_v1_proposed_rect_pt": [
+        58,
+        736,
+        170,
+        756
+      ],
+      "legacy_semantic_section": "Audit methodology & security processes",
+      "candidate_semantic_section": "Investigation and stage outcomes",
+      "candidate_specimen_page": 9,
+      "candidate_rect_pt": [
+        359,
+        327,
+        547,
+        350
+      ],
+      "adopted_family_or_field": null,
+      "adopted_rect_pt": null,
+      "actual_output_page": null,
+      "actual_annotation_rect_pt": null,
+      "actual_immutable_url": null,
+      "actual_target_sha256": null,
+      "actual_release_commit": null,
+      "actual_verification_status": "UNPOPULATED_DESIGN_ONLY"
+    },
+    {
+      "id": "PUB-04",
+      "target_role": "independent_assurance_review",
+      "visible_label": "Independent assurance review",
+      "primary_occurrences_in_pdf": 1,
+      "logical_instance": "first applicable section instance",
+      "target_contract": "payload commit-pinned exact assurance review",
+      "original_reference_family": 20,
+      "original_geometry_ids": [
+        "P20-L012",
+        "P20-L011",
+        "P20-L013",
+        "P20-L014"
+      ],
+      "original_aligned_v1_proposed_rect_pt": [
+        100,
+        377,
+        278,
+        398
+      ],
+      "legacy_semantic_section": "Independent security assurance",
+      "candidate_semantic_section": "Independent assurance",
+      "candidate_specimen_page": 12,
+      "candidate_rect_pt": [
+        349,
+        141,
+        547,
+        167
+      ],
+      "adopted_family_or_field": null,
+      "adopted_rect_pt": null,
+      "actual_output_page": null,
+      "actual_annotation_rect_pt": null,
+      "actual_immutable_url": null,
+      "actual_target_sha256": null,
+      "actual_release_commit": null,
+      "actual_verification_status": "UNPOPULATED_DESIGN_ONLY"
+    },
+    {
+      "id": "PUB-05",
+      "target_role": "evidence_package_zip",
+      "visible_label": "Supporting evidence package",
+      "primary_occurrences_in_pdf": 1,
+      "logical_instance": "first applicable section instance",
+      "target_contract": "payload commit-pinned exact ZIP",
+      "original_reference_family": 23,
+      "original_geometry_ids": [
+        "P23-L022",
+        "P23-L023",
+        "P23-L024"
+      ],
+      "original_aligned_v1_proposed_rect_pt": [
+        178,
+        358,
+        347,
+        382
+      ],
+      "legacy_semantic_section": "Key evidence index",
+      "candidate_semantic_section": "Evidence index and conclusion",
+      "candidate_specimen_page": 14,
+      "candidate_rect_pt": [
+        162,
+        202,
+        373,
+        228
+      ],
+      "adopted_family_or_field": null,
+      "adopted_rect_pt": null,
+      "actual_output_page": null,
+      "actual_annotation_rect_pt": null,
+      "actual_immutable_url": null,
+      "actual_target_sha256": null,
+      "actual_release_commit": null,
+      "actual_verification_status": "UNPOPULATED_DESIGN_ONLY"
+    },
+    {
+      "id": "PUB-06",
+      "target_role": "durable_operator_report",
+      "visible_label": "Audit execution report",
+      "primary_occurrences_in_pdf": 1,
+      "logical_instance": "first applicable section instance",
+      "target_contract": "payload commit-pinned exact durable operator report",
+      "original_reference_family": 23,
+      "original_geometry_ids": [
+        "P23-L025",
+        "P23-L026",
+        "P23-L027"
+      ],
+      "original_aligned_v1_proposed_rect_pt": [
+        178,
+        392,
+        347,
+        416
+      ],
+      "legacy_semantic_section": "Key evidence index",
+      "candidate_semantic_section": "Evidence index and conclusion",
+      "candidate_specimen_page": 14,
+      "candidate_rect_pt": [
+        162,
+        239,
+        373,
+        265
+      ],
+      "adopted_family_or_field": null,
+      "adopted_rect_pt": null,
+      "actual_output_page": null,
+      "actual_annotation_rect_pt": null,
+      "actual_immutable_url": null,
+      "actual_target_sha256": null,
+      "actual_release_commit": null,
+      "actual_verification_status": "UNPOPULATED_DESIGN_ONLY"
+    },
+    {
+      "id": "PUB-07",
+      "target_role": "evidence_payload_manifest",
+      "visible_label": "Evidence manifest",
+      "primary_occurrences_in_pdf": 1,
+      "logical_instance": "first applicable section instance",
+      "target_contract": "payload commit-pinned exact pre-PDF manifest",
+      "original_reference_family": 23,
+      "original_geometry_ids": [
+        "P23-L028",
+        "P23-L029",
+        "P23-L030"
+      ],
+      "original_aligned_v1_proposed_rect_pt": [
+        178,
+        426,
+        347,
+        450
+      ],
+      "legacy_semantic_section": "Key evidence index",
+      "candidate_semantic_section": "Evidence index and conclusion",
+      "candidate_specimen_page": 14,
+      "candidate_rect_pt": [
+        162,
+        276,
+        373,
+        302
+      ],
+      "adopted_family_or_field": null,
+      "adopted_rect_pt": null,
+      "actual_output_page": null,
+      "actual_annotation_rect_pt": null,
+      "actual_immutable_url": null,
+      "actual_target_sha256": null,
+      "actual_release_commit": null,
+      "actual_verification_status": "UNPOPULATED_DESIGN_ONLY"
+    },
+    {
+      "id": "PUB-08",
+      "target_role": "final_pdf",
+      "visible_label": "Final security audit PDF",
+      "primary_occurrences_in_pdf": 0,
+      "logical_instance": "external final release index only",
+      "target_contract": "final commit-pinned PDF in external index",
+      "original_reference_family": null,
+      "original_geometry_ids": [],
+      "original_aligned_v1_proposed_rect_pt": null,
+      "legacy_semantic_section": "Detached external archive index",
+      "candidate_semantic_section": "Detached external archive index",
+      "candidate_specimen_page": null,
+      "candidate_rect_pt": null,
+      "adopted_family_or_field": null,
+      "adopted_rect_pt": null,
+      "actual_output_page": null,
+      "actual_annotation_rect_pt": null,
+      "actual_immutable_url": null,
+      "actual_target_sha256": null,
+      "actual_release_commit": null,
+      "actual_verification_status": "EXTERNAL_ONLY_UNPOPULATED"
+    }
+  ]
+}
