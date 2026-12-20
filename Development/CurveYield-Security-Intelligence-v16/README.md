@@ -15,6 +15,7 @@ This folder stores the owner-authorized public **development documentation** for
 - **Round-09_REPORT-3-and-4-v2-Reinspection/:** both corrected reporting-documentation candidates pass their scoped independent inspections; all four REPORT assignments have passed documentary review. No production adoption, installation or release.
 - **Round-10_Reporting-Consolidation-Independent-Inspection/:** all nine private reporting-documentation wrapper categories passed; all four accepted component archives preserved exactly. Production adoption, installation and release remain outside this review.
 - **Round-11_Original-Theme-Restoration/:** design-only original-theme restoration for the approved 16-page fictional REPORT-3 layout; verified text retention and all 21 internal links. Private specimen v3 delivered for visual approval; accepted wrapper and installed plugin unchanged.
+- **Round-12_Findings-Presentation-Restoration/:** private 17-page fictional specimen v4 adds a findings register and expands individual finding presentation, preserving the approved content and original theme; 26 internal annotations validated. Prior artifacts and installed plugin unchanged.
 - Further development artifacts will be placed in this folder when completed, with their actual revision and status.
 
 No private audit evidence, source contract package, live verification material, credentials, implementation release, or unsupported assurance claim is included.
